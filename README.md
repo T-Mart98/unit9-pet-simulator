@@ -1,6 +1,6 @@
 # Pet Simulator - Unit 9 Project
 
-My Unit 9 project — buildind my first class-based app using:
+My Unit 9 project — building my first class-based app using:
 
 - **Class syntax**
 - **Arrays of objects**
